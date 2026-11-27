@@ -1,35 +1,54 @@
-# Achdan Ronawijaya — Portfolio
+# Achdan Rona Wijaya — Software Engineer Portfolio
 
-React + Vite portfolio, designed for a dark, professional engineering profile.
+Personal portfolio website showcasing my software engineering experience, projects, technical skills, and professional background.
 
-## Before publishing
+## About
 
-1. In `src/main.jsx`, replace `YOUR_EMAIL_HERE` with your real email address in all occurrences.
-2. Replace `YOUR_GITHUB_USERNAME` with your GitHub username.
-3. Review project descriptions and dates for accuracy.
-4. Add case-study links/screenshots later if available.
+Software Engineer with 19 years of experience building backend systems, web applications, mobile applications, integrations, and business software.
 
-## Run locally
+My experience includes working with multiple technology stacks, developing REST APIs, integrating payment systems, building mobile applications, and supporting production software.
 
-```bash
-npm install
-npm run dev
-```
+## Featured Projects
 
-Open the local URL printed by Vite.
+### Eazim
+Production e-commerce application involving mobile development, backend services, integrations, and admin CMS.
 
-## Build
+**Technologies:** React Native, Node.js, MySQL, Vue.js
 
-```bash
-npm run build
-```
+### Organo
+E-commerce application involving mobile applications, backend services, admin CMS, and business integrations.
 
-## Deploy to Vercel
+**Technologies:** React Native, Node.js, MySQL, Vue.js
 
-1. Push this folder to a GitHub repository.
-2. Sign in to Vercel using GitHub.
-3. Add New Project and import this repository.
-4. Vercel should detect Vite. Build command: `npm run build`; output directory: `dist`.
-5. Click Deploy. The public URL will be assigned by Vercel.
+### RentApp
+Personal rental marketplace application featuring product listings, rental bookings, payment integration, messaging, and reviews.
 
-This is an initial portfolio scaffold. Replace placeholder contact information and review factual content before publishing.
+**Technologies:** React Native, Node.js, MySQL
+
+## Technical Skills
+
+- **Backend:** Node.js, Golang, PHP, Java, REST APIs
+- **Frontend:** React, Vue.js, JavaScript, jQuery
+- **Mobile:** React Native, Android, Swift, iOS
+- **Database:** MySQL, MongoDB, Oracle, PostgreSQL, SQL Server
+- **Integrations:** Payment integration, Webhooks, API integration
+
+## Experience
+
+- Software Engineer — PT Bangkit Sukses Sejahtera
+- Senior Software Engineer — WTN EACIIT Vyasa Pte. Ltd.
+- Senior Software Engineer — PT Madina Mitra Teknik
+- Senior Software Engineer — PT Media Andalan Bersama
+- Software Engineer — PT Indomedia Group Pratama
+- Junior Software Engineer — PT Bedaplus Solution
+- Junior Software Engineer — PT EDI Indonesia
+
+## Contact
+
+- **LinkedIn:** https://www.linkedin.com/in/achdan-rona-91896955/
+- **GitHub:** https://github.com/WaEman
+- **Email:** achdanronawijaya@gmail.com
+
+---
+
+This repository contains my personal portfolio website.
