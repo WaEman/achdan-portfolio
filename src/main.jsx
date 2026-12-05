@@ -8,6 +8,28 @@ import './style.css';
 
 const projects = [
   {
+    name: 'MiniStore Management',
+    type: 'Retail Operations Platform',
+    category: 'IN ACTIVE USE',
+    description:
+      'MiniStore connects the checkout counter to inventory, purchasing, and cash management. Staff can scan items and record sales, while owners can see what sold, what needs restocking, and what customers still owe in one dashboard.',
+    tags: ['Go', 'React', 'MySQL', 'REST API'],
+    wideGallery: true,
+    images: [
+      { src: '/images/ministore/dashboard.webp', caption: 'Owner dashboard · Sales, low stock, and receivables' },
+      { src: '/images/ministore/checkout.webp', caption: 'Point of sale · Barcode search and checkout' },
+      { src: '/images/ministore/inventory.webp', caption: 'Inventory · Stock balances and movement history' },
+    ],
+    detailsTitle: 'Operational highlights',
+    details: [
+      'Ring up items by barcode, record cash or credit sales, and track installments against customer balances.',
+      'Follow stock from supplier order and goods receipt through sales, returns, and stock counts.',
+      'Track cash movements by shift and reconcile the till at closing.',
+      'Prevent duplicate checkouts on retries with idempotency keys and control staff access with operation-level permissions.',
+    ],
+    note: 'Delivered and in active use. Screenshots show sample figures from the product guide.',
+  },
+  {
     name: 'Eazim',
     type: 'Production E-commerce Application',
     category: 'PROFESSIONAL EXPERIENCE',
@@ -279,56 +301,66 @@ function ProjectCard({ project, index, onOpen }) {
 
       <p className="project-description">{project.description}</p>
 
-      <div className="project-gallery">
-        {project.images.map((image) => (
-          <figure
-            className="project-image clickable-image"
-            key={image.src}
-            onClick={() => onOpen(project, image)}
-          >
-            <img
-              src={image.src}
-              alt={`${project.name} - ${image.caption}`}
-              loading="lazy"
-              onError={(e) => {
-                e.currentTarget.style.display = 'none';
-              }}
-            />
-            <figcaption>
-              {image.caption} <ArrowUpRight size={14} />
-            </figcaption>
-          </figure>
-        ))}
-      </div>
-
-      <div className="project-contribution">
-        <h4>My contribution</h4>
-        <p>{project.role}</p>
-      </div>
-
-      <div className="project-details">
-        <h4>Technical contributions</h4>
-        <ul>
-          {project.details.slice(0, 4).map((detail) => (
-            <li key={detail}>{detail}</li>
+      {project.images?.length > 0 && (
+        <div className={project.wideGallery ? 'project-gallery project-gallery-wide' : 'project-gallery'}>
+          {project.images.map((image) => (
+            <figure
+              className="project-image clickable-image"
+              key={image.src}
+              onClick={() => onOpen(project, image)}
+            >
+              <img
+                src={image.src}
+                alt={`${project.name} - ${image.caption}`}
+                loading="lazy"
+                onError={(e) => {
+                  e.currentTarget.style.display = 'none';
+                }}
+              />
+              <figcaption>
+                {image.caption} <ArrowUpRight size={14} />
+              </figcaption>
+            </figure>
           ))}
-        </ul>
-      </div>
+        </div>
+      )}
 
-      <div className="tags">
-        {project.tags.map((tag) => (
-          <span key={tag}>{tag}</span>
-        ))}
-      </div>
+      {project.role && (
+        <div className="project-contribution">
+          <h4>My contribution</h4>
+          <p>{project.role}</p>
+        </div>
+      )}
 
-      <div className="project-note">{project.note}</div>
+      {project.details?.length > 0 && (
+        <div className="project-details">
+          <h4>{project.detailsTitle ?? 'Technical contributions'}</h4>
+          <ul>
+            {project.details.slice(0, 4).map((detail) => (
+              <li key={detail}>{detail}</li>
+            ))}
+          </ul>
+        </div>
+      )}
 
-      <button
-        className="project-detail-button"
-        onClick={() => onOpen(project)}
-      >
-        Explore project <ArrowUpRight size={16} />
-      </button>
+      {project.tags?.length > 0 && (
+        <div className="tags">
+          {project.tags.map((tag) => (
+            <span key={tag}>{tag}</span>
+          ))}
+        </div>
+      )}
+
+      {project.note && <div className="project-note">{project.note}</div>}
+
+      {project.details?.length > 0 && (
+        <button
+          className="project-detail-button"
+          onClick={() => onOpen(project)}
+        >
+          Explore project <ArrowUpRight size={16} />
+        </button>
+      )}
     </article>
   );
 }
@@ -370,13 +402,15 @@ function ProjectModal({ project, image, onClose }) {
 
             <p className="modal-description">{project.description}</p>
 
-            <div className="modal-block">
-              <h3>My role</h3>
-              <p>{project.role}</p>
-            </div>
+            {project.role && (
+              <div className="modal-block">
+                <h3>My role</h3>
+                <p>{project.role}</p>
+              </div>
+            )}
 
             <div className="modal-block">
-              <h3>Technical contributions</h3>
+              <h3>{project.detailsTitle ?? 'Technical contributions'}</h3>
               <ul>
                 {project.details.map((detail) => (
                   <li key={detail}>{detail}</li>

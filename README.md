@@ -10,6 +10,12 @@ My experience includes working with multiple technology stacks, developing REST 
 
 ## Featured Projects
 
+### MiniStore Management
+
+Retail operations platform in active use. It connects barcode-based checkout, inventory, purchasing, cash reconciliation, and customer receivables. The owner dashboard surfaces daily sales, items to restock, and outstanding balances.
+
+**Technologies:** Go, React, MySQL, REST API
+
 ### Eazim
 Production e-commerce application involving mobile development, backend services, integrations, and admin CMS.
 

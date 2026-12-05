@@ -1688,3 +1688,25 @@ footer {
         padding: 24px;
     }
 }
+.project-gallery.project-gallery-wide {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-gallery-wide > :first-child {
+    grid-column: 1 / -1;
+}
+
+.project-gallery-wide .project-image img {
+    height: auto;
+    aspect-ratio: 4 / 3;
+}
+
+.project-gallery-wide > :first-child img {
+    aspect-ratio: 109 / 70;
+}
+
+@media (max-width: 600px) {
+    .project-gallery.project-gallery-wide {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
