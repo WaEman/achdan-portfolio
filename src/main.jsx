@@ -532,7 +532,7 @@ function App() {
               <span className="dot" /> OPEN TO OPPORTUNITIES
             </div>
 
-            <h1>Achdan Rona <span>Wijaya</span></h1>
+            <h1>Achdan Ronawijaya</h1>
             <p className="hero-role">Senior Software Engineer · Backend &amp; Full Stack</p>
 
             <p className="lead">
