@@ -849,6 +849,13 @@ body {
     color: var(--premium-accent);
 }
 
+.hero-role {
+    margin: 16px 0 0;
+    font-size: clamp(17px, 2.2vw, 24px);
+    line-height: 1.4;
+    font-weight: 500;
+}
+
 .hero .lead {
     max-width: 600px;
     color: var(--premium-muted);

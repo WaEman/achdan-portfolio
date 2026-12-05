@@ -532,11 +532,8 @@ function App() {
               <span className="dot" /> OPEN TO OPPORTUNITIES
             </div>
 
-            <h1>
-              Senior Software
-              <br />
-              Engineer <span>building across the stack.</span>
-            </h1>
+            <h1>Achdan Rona <span>Wijaya</span></h1>
+            <p className="hero-role">Senior Software Engineer · Backend &amp; Full Stack</p>
 
             <p className="lead">
               19 years of software engineering experience in backend
